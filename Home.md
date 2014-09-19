@@ -1,8 +1,7 @@
-Cross compiling C++ on OSX for Raspberry Pi
+Some notes on cross compiling C++ projects on OSX for Raspberry Pi.
 
-[OpenFrameworks cross compile setup](https://github.com/timknapen/Raspberry/wiki/Setting-up-for-OpenFrameworks)
+[Setting up a cross compile toolchain for OpenFrameworks](https://github.com/timknapen/Raspberry/wiki/Setting-up-for-OpenFrameworks)
 
-[[test-page]]
 
 
 
