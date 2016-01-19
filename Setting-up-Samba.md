@@ -13,12 +13,16 @@ Check if your settings are OK
 
 	testparm
 
-Start that service
-
-	sudo service samba restart
-	
 check permissions on the folders you want to share
 
 	ls -l ./myFolder
 
+set Samba users
 
+	sudo smbpasswd -a username
+	
+
+Restart the samba service
+
+	sudo service samba restart
+	
