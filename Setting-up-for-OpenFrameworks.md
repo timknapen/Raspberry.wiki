@@ -129,7 +129,7 @@ Symlinks with a target starting with `/` are bad since they refer to a path outs
 	find . -maxdepth 1 -lname '/*' -ls
 
 
-Delete the bad ones an relink to a correct relative path like this ( From inside `/Volumes/xtools/arm-none-linux-gnueabi/usr/lib/arm-linux-gnueabihf` !)
+Delete the bad ones and relink to a correct relative path like this ( From inside `/Volumes/xtools/arm-none-linux-gnueabi/usr/lib/arm-linux-gnueabihf` !)
 
 	ln -sf ../../../lib/arm-linux-gnueabihf/libpng12.so.0 ./libpng12.so
 
