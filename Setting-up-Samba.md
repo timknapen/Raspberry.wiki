@@ -25,4 +25,3 @@ set Samba users
 Restart the samba service
 
 	sudo service samba restart
-	
